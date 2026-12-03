@@ -5,7 +5,7 @@
 
 ![Halfdisposal's GitHub Stats](https://github-readme-stats.shion.dev/api?username=halfdisposal&show_icons=true&theme=tokyonight)
 
-[//]: #![Activity Radar](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=halfdisposal&theme=tokyonight)
+<!-- ![Activity Radar](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=halfdisposal&theme=tokyonight) -->
 
 ## Skillsets
 [![My Skills](https://skillicons.dev/icons?i=python,c,cpp,zig)](https://skillicons.dev)
